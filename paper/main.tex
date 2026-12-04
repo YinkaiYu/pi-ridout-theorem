@@ -1,0 +1,80 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sc]{mathpazo}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[letterpaper,margin=1.08in]{geometry}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{184B68}
+\usepackage[unicode,colorlinks,allcolors=linkblue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A two-sided Ridout theorem for π},pdfauthor={Yin-Kai Yu}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{1.5em}
+\title{\textbf{A two-sided Ridout theorem for $\pi$}}
+\author{Yin-Kai Yu\\[3pt]\small Institute of Physics, Chinese Academy of Sciences}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a finite set \(P\) of primes, let \(s_P(n)\) be the largest divisor of \(n\) supported on \(P\). For every pair \(P,D\) and every \(\varepsilon>0\), we prove
+\(\lvert\pi-p/q\rvert>s_P(|p|)s_D(q)q^{-2-\varepsilon}\)
+for every sufficiently large denominator and every nonzero integer numerator, including unreduced presentations. In the convergents to \(\pi\), the two prime parts together have logarithmic size \(o(\log q)\). In every integer base, the first repeated starting position \(r(k)\) of a length-\(k\) word, counted from zero, satisfies \(\limsup r(k)/k\ge2\). We also construct uncountably many transcendental numbers satisfying all the same finite-prime inequalities for which every shift-invariant digit law occurs as a subsequential empirical limit in every base.
+\end{abstract}
+
+\section{Introduction}
+For an integer \(n\ge1\) and a finite set \(S\) of primes, put
+\[
+s_S(n)=\prod_{\ell\in S}\ell^{v_\ell(n)},\qquad s_{\varnothing}(n)=1.
+\]
+Ridout's extension of the Thue--Siegel--Roth theorem controls rational approximants to an algebraic irrational at the real place and at finitely many prime places \cite{Ridout}. For the transcendental number \(\pi\), the unrestricted irrationality exponent is two \cite{OpenAI}. For denominators supported on a fixed finite set of primes the exponent drops to one \cite[Theorems 1.1 and 1.2]{Yu}. Between these extremes lie denominators with a large smooth divisor and an unrestricted cofactor. We show that the corresponding saving survives, and that prescribed prime powers in the numerator give a second, multiplicative saving.
+
+\begin{theorem}\label{thm:main}
+Let \(P,D\) be finite sets of primes and \(\varepsilon>0\). There is a \(Q=Q(P,D,\varepsilon)\) such that for all integers \(q\ge Q\) and all nonzero integers \(p\),
+\[
+ \left|\pi-\frac pq\right| >
+ \frac{s_P(|p|)\,s_D(q)}{q^{2+\varepsilon}} .
+\]
+The sets may overlap and the fraction may be unreduced.
+\end{theorem}
+
+Equivalently, with \(|\ell|_\ell=\ell^{-1}\), the error multiplied by
+\(\prod_{\ell\in P}|p|_\ell\prod_{\ell\in D}|q|_\ell\) exceeds \(q^{-2-\varepsilon}\).
+Taking \(P=\varnothing\) and \(s_D(q)=q\) recovers the smooth-denominator estimate. For \(s_D(q)\ge q^\theta\), the exponent improves by \(\theta\) even when \(q/s_D(q)\) grows. For instance, if \(q=2^m r\) with \(r\) odd and \(2^m\le r<2^{m+1}\), the prime 2 alone supplies a factor of order \(\sqrt q\). Our proof gives an existence threshold.
+
+The arithmetic argument uses the weighted interpolation geometry of \cite{OpenAI,Yu}. Its new task is to make the same nonzero minor carry all the prescribed prime powers. Two expansions of its rows expose different divisors. One displays denominator powers, the other numerator powers. Alternation forces distinct labels in each surviving term. A common valuation profile converts the resulting divisibility at individual primes into a lower bound on the scale of the analytic estimate.
+
+For the ordinary base-\(b\) digits define \(r_b(k)\) as the least \(j\) for which the length-\(k\) word starting at \(j\) also occurs at some \(i<j\), numbering positions from zero. Section~\ref{sec:digits} proves \(\limsup r_b(k)/k\ge2\). The ordinary irrationality exponent alone cannot give this conclusion. The Kmo\v{s}ek--Shallit number has exponent two and binary first-repeat limsup \(3/2\) in this convention \cite[p.~936]{BK}.
+
+For \(0<x<1\), write \(d_b(x)\in\{0,\ldots,b-1\}^{\mathbb N}\) for its base-\(b\) digits, and \(T\) for the left shift. Give the sequence space its product topology and its Borel probabilities the weak topology.
+\begin{theorem}\label{thm:barrier}
+For every countable \(E\subset\mathbb R\) there is a transcendental \(x\in(0,1)\setminus E\) with both of the following properties.
+\begin{enumerate}
+\item The conclusion of Theorem~\ref{thm:main} holds with \(x\) in place of \(\pi\), for every \(P,D,\varepsilon\), with threshold allowed to depend on \(x\).
+\item For every \(b\ge2\), the subsequential limits of the empirical probabilities
+\(\displaystyle N^{-1}\sum_{j=0}^{N-1}\delta_{T^j d_b(x)}\)
+are precisely all \(T\)-invariant probabilities.
+\end{enumerate}
+Consequently every digit in every base has lower frequency zero and upper frequency one.
+\end{theorem}
+
+Section~\ref{sec:barrier} proves both properties on a single set of full measure for a changing-base Cantor probability. The digit phenomenon alone is Olsen's extreme non-normality \cite{Olsen}. Its coexistence with all the two-sided inequalities shows that these bounds constrain early repetitions while admitting maximal oscillation of digit frequencies. The normality of \(\pi\) remains undetermined by these results.
+
+\input{sections/arithmetic}
+\input{sections/digits}
+\input{sections/barrier}
+
+\section*{Formal verification and contributions}
+The companion development proves the main theorems using Mathlib's \texttt{Real.pi}, its digit function \texttt{Real.digits}, and weak convergence of probability measures. The arithmetic inequality is written in expanded form in \texttt{lean/Main.lean}. The joint existence theorem is in \texttt{lean/OrbitJoint.lean}. The repository fixes the source revisions and supplies transitive axiom reports and a kernel replay procedure. The weighted interpolation library of \cite{OpenAI} and its fixed-base extensions in \cite{Yu} retain their original provenance.
+
+Yin-Kai Yu directed this investigation as a follow-up to \cite{Yu}. OpenAI Codex agents developed the arguments, wrote the additional Lean proofs, and drafted the manuscript. The formal checks concern the declared Lean statements. The exposition and literature comparisons are open to independent review.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

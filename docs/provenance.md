@@ -1,0 +1,9 @@
+# Sources and contributions
+
+Yin-Kai Yu directed this investigation. OpenAI Codex agents developed the follow-up arguments, implemented the additional Lean proofs, and drafted the paper. The repository is an author-account research preprint. The axiom reports and kernel replay concern the formal declarations.
+
+The separated-weight interpolation theorem and its analytic framework originate in [OpenAI's September 2026 preprint and formalization](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026). We import these via [Yu's fixed-base release](https://github.com/YinkaiYu/pi-base-b-irrationality-exponent/tree/e6b9f208e1f7d6c7d5499b630c069548b51b3bdd), including its arbitrary-center geometry and rational-center analytic estimate. The 863 intact inherited Lean modules are enumerated in [the source list](../verification/inherited-modules.txt); their paths are relative to the upstream `lean/` directory, with module dots replaced by slashes. The remaining 64 modules in this paper's dependency graph include the audit entry point. Every module's SHA-256 is recorded in the manifest.
+
+The numerator label expansion and mixed valuation-profile estimates appear in [TwoSidedSeeds](../lean/TwoSidedSeeds.lean), [TwoSidedArithmetic](../lean/TwoSidedArithmetic.lean) and [TwoSidedProfile](../lean/TwoSidedProfile.lean). The passage to all presentations is in [UnreducedRidout](../lean/UnreducedRidout.lean). The digit argument uses the denominator-side bound. The weak-limit counterexample is built independently of interpolation and then compared with the same family of arithmetic inequalities.
+
+The Kmošek–Shallit comparison and Olsen's extreme non-normality theorem are prior work, with references in the manuscript. No claim of priority rests on the size of the formalization. [Bibliography](../paper/refs.bib) · [License](../LICENSE) · [Upstream notice](../NOTICE)

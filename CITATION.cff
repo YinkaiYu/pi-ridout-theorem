@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this preprint and the release version used."
+type: software
+title: "A two-sided Ridout theorem for π"
+authors:
+  - family-names: Yu
+    given-names: Yin-Kai
+    affiliation: "Institute of Physics, Chinese Academy of Sciences"
+    email: "yuyinkai@iphy.ac.cn"
+version: "1.0.0"
+date-released: 2026-12-04
+license: Apache-2.0
+repository-code: "https://github.com/YinkaiYu/pi-two-sided-ridout"
+preferred-citation:
+  type: unpublished
+  title: "A two-sided Ridout theorem for π"
+  authors:
+    - family-names: Yu
+      given-names: Yin-Kai
+  year: 2026
+  url: "https://github.com/YinkaiYu/pi-two-sided-ridout/releases/tag/v1.0.0"
