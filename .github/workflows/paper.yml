@@ -44,7 +44,10 @@ jobs:
           overfull = re.findall(r"Overfull .*", log)
           underfull = re.findall(r"Underfull .*", log)
           warns = re.findall(r"(?:LaTeX|Package|Class) .*Warning.*", log)
-          bib_warns = [l for l in blg.splitlines() if "warning" in l.lower() or "error" in l.lower()]
+          bib_warns = [
+              l for l in blg.splitlines()
+              if "warning--" in l.lower() or "there was" in l.lower() or "there were" in l.lower()
+          ]
           if overfull or underfull or warns or bib_warns:
               print("Overfull:", overfull)
               print("Underfull:", underfull)
