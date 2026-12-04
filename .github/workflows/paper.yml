@@ -1,0 +1,61 @@
+name: Manuscript, Verification & Export Sync
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify recorded manifest, 15-block certificate, and paper exports
+        run: |
+          python3 scripts/check_release.py
+          python3 research/verify_block_certificate.py
+          python3 scripts/export_paper.py --check
+
+      - name: Compile LaTeX manuscript
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: paper
+          args: -pdf -bibtex -interaction=nonstopmode -halt-on-error
+
+      - name: Check LaTeX and BibTeX logs for warnings
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          p = pathlib.Path("paper")
+          log = p.joinpath("main.log").read_text(encoding="latin1", errors="ignore")
+          blg = p.joinpath("main.blg").read_text(encoding="latin1", errors="ignore")
+          overfull = re.findall(r"Overfull .*", log)
+          underfull = re.findall(r"Underfull .*", log)
+          warns = re.findall(r"(?:LaTeX|Package|Class) .*Warning.*", log)
+          bib_warns = [l for l in blg.splitlines() if "warning" in l.lower() or "error" in l.lower()]
+          if overfull or underfull or warns or bib_warns:
+              print("Overfull:", overfull)
+              print("Underfull:", underfull)
+              print("Warnings:", warns)
+              print("BibTeX warnings:", bib_warns)
+              sys.exit(1)
+          print("Zero TeX/BibTeX warnings and zero overfull/underfull hboxes.")
+          PY
+
+      - name: Upload compiled PDF manuscript
+        uses: actions/upload-artifact@v4
+        with:
+          name: manuscript-pdf
+          path: paper/main.pdf

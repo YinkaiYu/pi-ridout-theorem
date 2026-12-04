@@ -1,0 +1,20 @@
+name: Mathematical comment or typo report
+description: Report a mathematical question, notation issue, or typographical error in the manuscript
+title: "[Math] "
+labels: ["manuscript"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Location in manuscript or web reader
+      description: Cite exact section, theorem/lemma number, equation, or page number in paper/main.tex or paper/main.html.
+      placeholder: "e.g., Section 3.3, Proposition 3.3, Eq. (3.4)"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the mathematical issue, suggested improvement, or question clearly.
+    validations:
+      required: true

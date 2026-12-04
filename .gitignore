@@ -9,5 +9,6 @@ paper/*.bbl
 paper/*.blg
 paper/*.fdb_latexmk
 paper/*.fls
+paper/*.toc
 paper/*.synctex.gz
 .DS_Store

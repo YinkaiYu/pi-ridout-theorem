@@ -1,0 +1,24 @@
+name: Formalization or verification report
+description: Report an issue reproducing the Lean 4.36.0 build, kernel replay, manifest check, or finite 15-block script
+title: "[Verification] "
+labels: ["verification"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Verification component
+      options:
+        - "scripts/check_release.py"
+        - "scripts/verify.py (Lean build & kernel replay)"
+        - "research/verify_block_certificate.py"
+        - "scripts/export_paper.py --check"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Command and output
+      description: Paste the command you ran, environment details (OS / Python / elan version), and observed output.
+      render: shell
+    validations:
+      required: true
