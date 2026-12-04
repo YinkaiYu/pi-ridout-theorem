@@ -11,7 +11,7 @@
 \usepackage[most]{tcolorbox}
 \usepackage[margin=1.05in,headheight=14pt]{geometry}
 \usepackage{xurl}
-\usepackage[colorlinks=true,linkcolor=navy,citecolor=burgundy,urlcolor=navy,pdftitle={Ridout's theorem and the digits of pi},pdfauthor={Yin-Kai Yu}]{hyperref}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=burgundy,urlcolor=navy,pdftitle={Ridout's theorem for pi},pdfauthor={Yin-Kai Yu}]{hyperref}
 \usepackage[nameinlink,noabbrev]{cleveref}
 
 \definecolor{navy}{HTML}{1B365D}
@@ -47,7 +47,7 @@
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\textsc{Ridout's theorem and the digits of $\pi$}}
+\fancyhead[L]{\small\textsc{Ridout's theorem for $\pi$}}
 \fancyhead[R]{\small\textsc{Yin-Kai Yu}}
 \fancyfoot[C]{\small\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -75,7 +75,7 @@
 \thispagestyle{plain}
 
 \begin{center}
-  {\LARGE\bfseries\color{navy} Ridout's theorem and the digits of \texorpdfstring{$\pi$}{pi}}\\[0.75em]
+  {\LARGE\bfseries\color{navy} Ridout's theorem for \texorpdfstring{$\pi$}{pi}}\\[0.75em]
   {\large Yin-Kai Yu}\\[0.25em]
   {\small\textit{Institute of Physics, Chinese Academy of Sciences}}\\
   {\small\href{mailto:yuyinkai@iphy.ac.cn}{\texttt{yuyinkai@iphy.ac.cn}} \;\textperiodcentered\; December 2026}
@@ -902,7 +902,7 @@ By the first Borel--Cantelli lemma, $\lambda$-almost every $x \in [0, 1]$ satisf
 \end{proof}
 
 \begin{remark}
-Taking Theorem~\ref{thm:interp} from~\cite{openai2026} as input, all remaining proofs above are complete on paper. Independently, the companion Lean~4.36.0 development (building on~\cite{openai2026, yu2026}, with 37 declarations exported in \texttt{lean/Main.lean} and kernel-replayed across all 64 follow-up modules) verifies Theorems~\ref{thm:main}, \ref{thm:first-repeat}, \ref{thm:fifteen}, and~\ref{thm:barrier} together with Corollaries~\ref{cor:convergents} and~\ref{cor:hamming} using only Lean's standard axioms, and a standalone Python script independently reproduces the finite fifteen-block enumeration in Theorem~\ref{thm:fifteen}. The repository and bilingual online HTML edition are available at \url{https://github.com/YinkaiYu/pi-two-sided-ridout} and \url{https://www.yykspace.com/pi-two-sided-ridout/}.
+Taking Theorem~\ref{thm:interp} from~\cite{openai2026} as input, all remaining proofs above are complete on paper. Independently, the companion Lean~4.36.0 development (building on~\cite{openai2026, yu2026}, with 37 declarations exported in \texttt{lean/Main.lean} and kernel-replayed across all 64 follow-up modules) verifies Theorems~\ref{thm:main}, \ref{thm:first-repeat}, \ref{thm:fifteen}, and~\ref{thm:barrier} together with Corollaries~\ref{cor:convergents} and~\ref{cor:hamming} using only Lean's standard axioms, and a standalone Python script independently reproduces the finite fifteen-block enumeration in Theorem~\ref{thm:fifteen}. The repository and bilingual online HTML edition are available at \url{https://github.com/YinkaiYu/pi-ridout-theorem} and \url{https://www.yykspace.com/pi-ridout-theorem/}.
 \end{remark}
 
 \bibliographystyle{plain}

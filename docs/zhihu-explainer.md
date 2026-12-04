@@ -7,7 +7,7 @@
 - **通常的有理逼近**：用任意整数分数 $\frac{p}{q}$ 去逼近 $\pi$，误差最多能比 $q^{-2}$ 小多少？此前已有经典结论表明，$\pi$ 的无理性指数等于 $2$——也就是说，无论取哪一种分数 $\frac{p}{q}$，只要分母 $q$ 足够大，就有 $\left|\pi - \frac{p}{q}\right| > q^{-2-\varepsilon}$。
 - **如果分数的分子或分母特别“整齐”呢？** 比如只允许分母是 $10^k$、$2^k$，或者允许分子 $p$ 和分母 $q$ 中各自带有一大块由指定素数（比如 $2, 3, 5$）乘出来的光滑因子。直觉上，“凑得太巧”的分数应该更难精确命中 $\pi$。
 
-本文介绍一项围绕这一问题的新进展（[英文原论文](../paper/main.md) / [双语在线版](https://www.yykspace.com/pi-two-sided-ridout/)）。只要学过大学《高等数学》和《线性代数》，就能顺着一条清晰的主线看懂它的核心问题、直观思路、数字展开的惊人推论，以及为什么一条“表面上强到极致”的数论不等式依然无法直接证明 $\pi$ 是正规数。
+本文介绍一项围绕这一问题的新进展（[英文原论文](../paper/main.md) / [双语在线版](https://www.yykspace.com/pi-ridout-theorem/)）。只要学过大学《高等数学》和《线性代数》，就能顺着一条清晰的主线看懂它的核心问题、直观思路、数字展开的惊人推论，以及为什么一条“表面上强到极致”的数论不等式依然无法直接证明 $\pi$ 是正规数。
 
 ---
 
@@ -148,4 +148,4 @@ $$\limsup_{k\to\infty} \frac{p_b(k)}{k} \ge \limsup_{k\to\infty} \frac{r_b(k)}{k
 
 ---
 
-*本文对应学术论文：[Ridout's theorem and the digits of $\pi$](../paper/main.md)（[PDF 下载](../paper/main.pdf)｜[中英双语在线交互阅读](https://www.yykspace.com/pi-two-sided-ridout/)）。*
+*本文对应学术论文：[Ridout's theorem for $\pi$](../paper/main.md)（[PDF 下载](../paper/main.pdf)｜[中英双语在线交互阅读](https://www.yykspace.com/pi-ridout-theorem/)）。*

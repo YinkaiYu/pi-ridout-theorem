@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Online Bilingual Reader
-    url: https://www.yykspace.com/pi-two-sided-ridout/
+    url: https://www.yykspace.com/pi-ridout-theorem/
     about: Read the interactive EN / 中文 KaTeX edition and inspect theorem cross-references.
   - name: Popular-Science Walkthrough (中文)
-    url: https://github.com/YinkaiYu/pi-two-sided-ridout/blob/main/docs/zhihu-explainer.md
+    url: https://github.com/YinkaiYu/pi-ridout-theorem/blob/main/docs/zhihu-explainer.md
     about: Accessible Chinese exposition requiring only undergraduate calculus and linear algebra.

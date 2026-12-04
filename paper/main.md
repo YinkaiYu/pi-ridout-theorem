@@ -1,9 +1,9 @@
-# Ridout's theorem and the digits of $\pi$
+# Ridout's theorem for $\pi$
 
 **Yin-Kai Yu**  
 *Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026
 
-[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/pi-two-sided-ridout/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
+[PDF Edition](main.pdf) · [Online HTML Reader](https://www.yykspace.com/pi-ridout-theorem/) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)
 
 ---
 
@@ -827,7 +827,7 @@ $$
 
 By the first Borel–Cantelli lemma, $\lambda$-almost every $x \in [0, 1]$ satisfies [(1.1)](#eq-1-1) for a given triple $(P, D, \varepsilon)$. Intersecting these full-measure events over the countably many finite prime sets $P, D$ and rational exponents $\varepsilon = 1/n$ ($n \ge 1$), and then excluding the countable set $E \cup (\mathbb{Q} \cap [0,1]) \cup \{\text{real algebraic numbers}\} \cup \mathcal{E}_{\mathrm{grid}}$ of zero $\lambda$-measure, leaves a full-measure (hence uncountable) set of transcendental numbers $x \in (0, 1) \setminus E$ satisfying both (1) and (2) via Lemma [6.1](#lemma-6-1). $\square$
 
-**Remark.** Taking Theorem [2.1](#theorem-2-1) from [[23](#ref-openai2026)] as input, all remaining proofs above are complete on paper. Independently, the companion Lean 4.36.0 development (building on [[23](#ref-openai2026), [30](#ref-yu2026)], with 37 declarations exported in `lean/Main.lean` and kernel-replayed across all 64 follow-up modules) verifies Theorems [1.1](#theorem-1-1), [1.3](#theorem-1-3), [1.4](#theorem-1-4), and [1.6](#theorem-1-6) together with Corollaries [1.2](#corollary-1-2) and [1.5](#corollary-1-5) using only Lean's standard axioms, and a standalone Python script independently reproduces the finite fifteen-block enumeration in Theorem [1.4](#theorem-1-4). The repository and bilingual online HTML edition are available at [https://github.com/YinkaiYu/pi-two-sided-ridout](https://github.com/YinkaiYu/pi-two-sided-ridout) and [https://www.yykspace.com/pi-two-sided-ridout/](https://www.yykspace.com/pi-two-sided-ridout/).
+**Remark.** Taking Theorem [2.1](#theorem-2-1) from [[23](#ref-openai2026)] as input, all remaining proofs above are complete on paper. Independently, the companion Lean 4.36.0 development (building on [[23](#ref-openai2026), [30](#ref-yu2026)], with 37 declarations exported in `lean/Main.lean` and kernel-replayed across all 64 follow-up modules) verifies Theorems [1.1](#theorem-1-1), [1.3](#theorem-1-3), [1.4](#theorem-1-4), and [1.6](#theorem-1-6) together with Corollaries [1.2](#corollary-1-2) and [1.5](#corollary-1-5) using only Lean's standard axioms, and a standalone Python script independently reproduces the finite fifteen-block enumeration in Theorem [1.4](#theorem-1-4). The repository and bilingual online HTML edition are available at [https://github.com/YinkaiYu/pi-ridout-theorem](https://github.com/YinkaiYu/pi-ridout-theorem) and [https://www.yykspace.com/pi-ridout-theorem/](https://www.yykspace.com/pi-ridout-theorem/).
 
 <a id="sec-references"></a>
 ## References

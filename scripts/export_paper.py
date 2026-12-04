@@ -28,8 +28,8 @@ MD_PATH = PAPER_DIR / "main.md"
 HTML_PATH = PAPER_DIR / "main.html"
 REFDOC_PATH = ROOT / "docs" / "references.md"
 
-REPO_URL = "https://github.com/YinkaiYu/pi-two-sided-ridout"
-PAGES_URL = "https://www.yykspace.com/pi-two-sided-ridout/"
+REPO_URL = "https://github.com/YinkaiYu/pi-ridout-theorem"
+PAGES_URL = "https://www.yykspace.com/pi-ridout-theorem/"
 
 TEX_MACROS = [
     (re.compile(r"\\Z(?![A-Za-z])"), r"\\mathbb{Z}"),
@@ -1186,15 +1186,15 @@ def extract_abstract(tex: str) -> list[str]:
 
 
 def build_bibtex_entry() -> str:
-    return """@article{yu2026pi-ridout-digits,
+    return """@article{yu2026pi-ridout,
   author       = {Yu, Yin-Kai},
-  title        = {Ridout's theorem and the digits of $\\pi$},
+  title        = {Ridout's theorem for $\\pi$},
   institution  = {Institute of Physics, Chinese Academy of Sciences},
   email        = {yuyinkai@iphy.ac.cn},
   year         = {2026},
   month        = {December},
   note         = {Preprint and Lean 4 formalization},
-  url          = {https://github.com/YinkaiYu/pi-two-sided-ridout}
+  url          = {https://github.com/YinkaiYu/pi-ridout-theorem}
 }"""
 
 
@@ -1262,7 +1262,7 @@ def build_outputs() -> tuple[str, str, str, str]:
     svg2_content = generate_cantor_svg()
 
     md_parts = [
-        "# Ridout's theorem and the digits of $\\pi$\n",
+        "# Ridout's theorem for $\\pi$\n",
         "**Yin-Kai Yu**  ",
         "*Institute of Physics, Chinese Academy of Sciences* · [yuyinkai@iphy.ac.cn](mailto:yuyinkai@iphy.ac.cn) · December 2026\n",
         f"[PDF Edition](main.pdf) · [Online HTML Reader]({PAGES_URL}) · [LaTeX Source](main.tex) · [BibTeX](refs.bib) · [Lean 4 Formalization](../lean/Main.lean)\n",
@@ -1335,7 +1335,7 @@ def build_outputs() -> tuple[str, str, str, str]:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ridout's theorem and the digits of pi — Yin-Kai Yu</title>
+  <title>Ridout's theorem for pi — Yin-Kai Yu</title>
   <meta name="author" content="Yin-Kai Yu">
   <meta name="description" content="Ridout's theorem for pi, base-b digit repetition obstructions, fifteen-block template bounds, and a sharp non-normality barrier.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
@@ -1680,7 +1680,7 @@ def build_outputs() -> tuple[str, str, str, str]:
   <div class="progress-bar" id="progressBar"></div>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#top"><span class="lang-en">Ridout's theorem and the digits of &pi;</span><span class="lang-zh">&pi; 的 Ridout 定理与数字结构</span></a>
+      <a class="brand" href="#top"><span class="lang-en">Ridout's theorem for &pi;</span><span class="lang-zh">&pi; 的 Ridout 定理</span></a>
       <div class="actions">
         <button class="btn toc-toggle" id="tocToggle" type="button"><span class="lang-en">Contents</span><span class="lang-zh">目录</span></button>
         <a class="btn btn-primary" href="main.pdf"><span class="lang-en">Download PDF</span><span class="lang-zh">下载 PDF</span></a>
@@ -1708,7 +1708,7 @@ def build_outputs() -> tuple[str, str, str, str]:
     <main class="paper-main">
       <div class="lang-en">
         <header class="paper-header">
-          <h1>Ridout's theorem and the digits of <span class="math-inline">$\\pi$</span></h1>
+          <h1>Ridout's theorem for <span class="math-inline">$\\pi$</span></h1>
           <div class="author-name">Yin-Kai Yu</div>
           <div class="author-affil">Institute of Physics, Chinese Academy of Sciences</div>
           <div class="author-meta"><a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a> &middot; December 2026</div>
@@ -1729,7 +1729,7 @@ def build_outputs() -> tuple[str, str, str, str]:
 
       <div class="lang-zh">
         <header class="paper-header">
-          <h1>圆周率 <span class="math-inline">$\\pi$</span> 的 Ridout 定理与数字结构</h1>
+          <h1>圆周率 <span class="math-inline">$\\pi$</span> 的 Ridout 定理</h1>
           <div class="author-name">Yin-Kai Yu</div>
           <div class="author-affil">中国科学院物理研究所（Institute of Physics, Chinese Academy of Sciences）</div>
           <div class="author-meta"><a href="mailto:yuyinkai@iphy.ac.cn"><code>yuyinkai@iphy.ac.cn</code></a> &middot; 2026 年 12 月</div>
@@ -1811,8 +1811,8 @@ def build_outputs() -> tuple[str, str, str, str]:
         root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
         langBtn.textContent = lang === "zh" ? "EN" : "中文";
         document.title = lang === "zh"
-          ? "圆周率 pi 的 Ridout 定理与数字结构 — Yin-Kai Yu"
-          : "Ridout's theorem and the digits of pi — Yin-Kai Yu";
+          ? "圆周率 pi 的 Ridout 定理 — Yin-Kai Yu"
+          : "Ridout's theorem for pi — Yin-Kai Yu";
       }};
       const urlLang = new URLSearchParams(window.location.search).get("lang");
       const initLang = (urlLang === "zh" || urlLang === "en") ? urlLang : (localStorage.getItem("paper-lang") || "en");

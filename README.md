@@ -1,21 +1,21 @@
 <div align="center">
 
-<h1>Ridout's theorem and the digits of &pi;</h1>
+<h1>Ridout's theorem for &pi;</h1>
 
 <p><strong>Yin-Kai Yu</strong> &middot; Institute of Physics, Chinese Academy of Sciences</p>
 
 <p>
-  <a href="https://www.yykspace.com/pi-two-sided-ridout/"><img src="https://img.shields.io/badge/Online%20Reader-EN%20%2F%20%E4%B8%AD%E6%96%87-1b365d?style=flat-square" alt="Online Bilingual Reader"></a>
+  <a href="https://www.yykspace.com/pi-ridout-theorem/"><img src="https://img.shields.io/badge/Online%20Reader-EN%20%2F%20%E4%B8%AD%E6%96%87-1b365d?style=flat-square" alt="Online Bilingual Reader"></a>
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Manuscript-PDF%20(24%20pp.)-7a1f3d?style=flat-square" alt="PDF Manuscript"></a>
   <a href="docs/zhihu-explainer.md"><img src="https://img.shields.io/badge/%E7%A7%91%E6%99%AE%E5%AF%BC%E8%AF%BB-%E7%9F%A5%E4%B9%8E%E9%95%BF%E6%96%87-0f766e?style=flat-square" alt="Chinese Popular-Science Explainer"></a>
   <a href="lean/Main.lean"><img src="https://img.shields.io/badge/Lean-v4.36.0-3b5998?style=flat-square" alt="Lean 4.36.0"></a>
-  <a href="https://github.com/YinkaiYu/pi-two-sided-ridout/actions/workflows/paper.yml"><img src="https://github.com/YinkaiYu/pi-two-sided-ridout/actions/workflows/paper.yml/badge.svg" alt="Paper CI"></a>
-  <a href="https://github.com/YinkaiYu/pi-two-sided-ridout/actions/workflows/pages.yml"><img src="https://github.com/YinkaiYu/pi-two-sided-ridout/actions/workflows/pages.yml/badge.svg" alt="Pages"></a>
+  <a href="https://github.com/YinkaiYu/pi-ridout-theorem/actions/workflows/paper.yml"><img src="https://github.com/YinkaiYu/pi-ridout-theorem/actions/workflows/paper.yml/badge.svg" alt="Paper CI"></a>
+  <a href="https://github.com/YinkaiYu/pi-ridout-theorem/actions/workflows/pages.yml"><img src="https://github.com/YinkaiYu/pi-ridout-theorem/actions/workflows/pages.yml/badge.svg" alt="Pages"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-555555?style=flat-square" alt="License: Apache-2.0"></a>
 </p>
 
 <p>
-  <a href="https://www.yykspace.com/pi-two-sided-ridout/">Interactive Web Edition</a> &middot;
+  <a href="https://www.yykspace.com/pi-ridout-theorem/">Interactive Web Edition</a> &middot;
   <a href="paper/main.pdf">Download PDF</a> &middot;
   <a href="paper/main.md">Markdown Edition</a> &middot;
   <a href="paper/main.tex">LaTeX Source</a> &middot;
@@ -123,15 +123,15 @@ latexmk -pdf -bibtex -interaction=nonstopmode -halt-on-error main.tex
 ## Citation
 
 ```bibtex
-@article{yu2026pi-ridout-digits,
+@article{yu2026pi-ridout,
   author       = {Yu, Yin-Kai},
-  title        = {Ridout's theorem and the digits of $\pi$},
+  title        = {Ridout's theorem for $\pi$},
   institution  = {Institute of Physics, Chinese Academy of Sciences},
   email        = {yuyinkai@iphy.ac.cn},
   year         = {2026},
   month        = {December},
   note         = {Preprint and Lean 4 formalization},
-  url          = {https://github.com/YinkaiYu/pi-two-sided-ridout}
+  url          = {https://github.com/YinkaiYu/pi-ridout-theorem}
 }
 ```
 

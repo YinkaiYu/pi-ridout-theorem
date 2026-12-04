@@ -1,6 +1,6 @@
 # Contributing guidelines
 
-Thank you for contributing to **Ridout's theorem and the digits of pi**. Please follow the conventions below so the manuscript, web editions, bibliography, and Lean 4.36.0 verification stay aligned.
+Thank you for contributing to **Ridout's theorem for pi**. Please follow the conventions below so the manuscript, web editions, bibliography, and Lean 4.36.0 verification stay aligned.
 
 ## Reporting issues
 

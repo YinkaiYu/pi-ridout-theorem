@@ -7,7 +7,7 @@ The authoritative manuscript lives at [paper/main.tex](../paper/main.tex) and co
 | Format | Path / URL | Source |
 | --- | --- | --- |
 | PDF Edition | [paper/main.pdf](../paper/main.pdf) | Compiled from `paper/main.tex` + `paper/refs.bib` |
-| Bilingual Web Edition | [paper/main.html](../paper/main.html) · [Live Pages](https://www.yykspace.com/pi-two-sided-ridout/) | Exported via [scripts/export_paper.py](../scripts/export_paper.py) + [scripts/paper_zh.py](../scripts/paper_zh.py) |
+| Bilingual Web Edition | [paper/main.html](../paper/main.html) · [Live Pages](https://www.yykspace.com/pi-ridout-theorem/) | Exported via [scripts/export_paper.py](../scripts/export_paper.py) + [scripts/paper_zh.py](../scripts/paper_zh.py) |
 | GitHub Markdown Edition | [paper/main.md](../paper/main.md) | Exported via [scripts/export_paper.py](../scripts/export_paper.py) |
 | Vector Figures | [dual-expansions.svg](../paper/figures/dual-expansions.svg), [changing-base-cantor.svg](../paper/figures/changing-base-cantor.svg) | Synchronized SVG counterparts to TikZ Figures 1 and 2 |
 

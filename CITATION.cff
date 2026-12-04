@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Ridout's theorem and the digits of pi"
+title: "Ridout's theorem for pi"
 message: "If you cite this work, please use the metadata below."
 type: software
 version: 1.1.0
@@ -10,8 +10,8 @@ authors:
     email: yuyinkai@iphy.ac.cn
     affiliation: "Institute of Physics, Chinese Academy of Sciences"
 license: Apache-2.0
-repository-code: "https://github.com/YinkaiYu/pi-two-sided-ridout"
-url: "https://www.yykspace.com/pi-two-sided-ridout/"
+repository-code: "https://github.com/YinkaiYu/pi-ridout-theorem"
+url: "https://www.yykspace.com/pi-ridout-theorem/"
 keywords:
   - Diophantine approximation
   - Ridout theorem
