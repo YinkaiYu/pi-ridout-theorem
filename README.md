@@ -2,7 +2,7 @@
 
 **Yin-Kai Yu** · Institute of Physics, Chinese Academy of Sciences · Research preprint, December 4, 2026
 
-[Read the paper (PDF)](paper/main.pdf) · [Read on GitHub](paper/main.md) · [HTML edition](https://yinkaiyu.github.io/pi-two-sided-ridout/paper/main.html) · [TeX source](paper/main.tex) · [Formal statements](lean/Main.lean) · [中文导读](docs/zh.md)
+[Read the paper (PDF)](paper/main.pdf) · [Read on GitHub](paper/main.md) · [HTML edition](https://www.yykspace.com/pi-two-sided-ridout/paper/main.html) · [TeX source](paper/main.tex) · [Formal statements](lean/Main.lean) · [中文导读](docs/zh.md)
 
 For a positive integer $n$, let $s_S(n)$ be its largest divisor supported on the finite set of primes $S$. For every pair of finite prime sets $P,D$ and every $\varepsilon>0$, the paper proves
 
