@@ -121,6 +121,12 @@ latexmk -pdf -bibtex -interaction=nonstopmode -halt-on-error main.tex
 
 **Full Lean 4.36.0 rebuild and kernel replay:** follow [docs/verification.md](docs/verification.md) using `lake exe cache get && lake build` and `python3 scripts/verify.py`.
 
+## Follow-Up Work
+
+This paper is also collected alongside four subsequent Lean 4 papers in [YinkaiYu/math](https://github.com/YinkaiYu/math) (including *Separated words have complexity at least $3k$*, which sharpens the subword complexity bound to $\liminf p_b(k)/k \ge 3$ in every integer base $b \ge 2$).
+
+- **Shawn Krisman**, [Ridout's theorem for logarithms of rational numbers: the denominator form](https://hexagonmath.org/2612.00577v1) (`hexagon:2612.00577v1`, December 2026) — combines the valuation-profile argument of this paper with moving-centre interpolation and a twisted row decomposition to prove the denominator half of Ridout's theorem for $u \log s + v$ (formalized in Lean 4), derives the fifteen-block digit obstruction, and applies [YinkaiYu/math](https://github.com/YinkaiYu/math) Paper 03 to deduce $\liminf p_b(k)/k \ge 3$.
+
 ## Citation
 
 ```bibtex
